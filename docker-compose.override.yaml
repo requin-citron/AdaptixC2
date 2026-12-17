@@ -1,5 +1,6 @@
 services:
   adaptix-server-runtime:
+    container_name: !reset null
     volumes:
       # --- Extensions -------------------------------------------------------
       # À décommenter SEULEMENT après
